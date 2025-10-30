@@ -1,0 +1,10 @@
+Homework 6: Matrix ADT
+
+- Implemented opaque Matrix ADT with dynamic 2D float array
+- mat_create: identity for square, zero otherwise
+- mat_print: "%8.3f" in 8-character fields
+- All functions implemented and tested
+- All 7 tests pass with ./RUN
+- No memory leaks
+
+Git log:b3bf1b5 FINAL: Matrix ADT complete
